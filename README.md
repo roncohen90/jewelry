@@ -1,4 +1,4 @@
-# Orel Waizman Jewelry
+# Jewelry
 
 ## Overview
 A Hebrew (RTL) website for a jewelry and diamond studio, with selected works and a diamond 4Cs guide.
